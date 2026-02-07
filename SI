@@ -1,0 +1,92 @@
+import React from "react";
+
+export default function OpulentManagement() {
+  return (
+    <div className="font-sans text-neutral-900">
+      {/* Hero */}
+      <section className="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-neutral-950 text-white">
+        <h1 className="text-5xl md:text-6xl font-bold tracking-tight">OPULENT MANAGEMENT</h1>
+        <p className="mt-6 max-w-2xl text-lg text-neutral-300">
+          A record label and artist consultancy operating at the intersection of culture, strategy, and execution.
+        </p>
+      </section>
+
+      {/* About */}
+      <section className="py-20 px-6 max-w-5xl mx-auto">
+        <h2 className="text-3xl font-semibold">About</h2>
+        <p className="mt-6 text-neutral-700">
+          Opulent Management is built to develop artists and labels with long-term vision. We operate equally as a
+          record label and a consultancy—partnering with talent, creatives, and businesses to move culture forward
+          while maintaining a corporate-level standard of execution.
+        </p>
+      </section>
+
+      {/* Record Label */}
+      <section className="py-20 px-6 bg-neutral-100">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl font-semibold">Record Label</h2>
+          <p className="mt-6 text-neutral-700">
+            As a label, Opulent Management focuses on strategic artist development, release planning, and brand
+            positioning. We work closely with our roster to ensure every release has intention, impact, and
+            longevity.
+          </p>
+          <div className="mt-10 grid md:grid-cols-3 gap-6">
+            <div className="p-6 bg-white rounded-2xl shadow">Artist Development</div>
+            <div className="p-6 bg-white rounded-2xl shadow">Release Strategy</div>
+            <div className="p-6 bg-white rounded-2xl shadow">Creative Direction</div>
+          </div>
+        </div>
+      </section>
+
+      {/* Consultancy */}
+      <section className="py-20 px-6 max-w-5xl mx-auto">
+        <h2 className="text-3xl font-semibold">Consultancy Services</h2>
+        <p className="mt-6 text-neutral-700">
+          We consult artists, labels, and music businesses through fully tailor‑made engagements. Every partnership is built around the client’s goals, scale, and long‑term vision—no fixed packages, no generic solutions.
+        </p>
+        <ul className="mt-10 grid md:grid-cols-2 gap-6">
+          <li className="p-6 border rounded-2xl">Artist Marketing & Strategy</li>
+          <li className="p-6 border rounded-2xl">PR & Press Campaigns</li>
+          <li className="p-6 border rounded-2xl">Music Release Strategy & Distribution</li>
+          <li className="p-6 border rounded-2xl">Merch Strategy & Fulfillment</li>
+          <li className="p-6 border rounded-2xl">Artist Management</li>
+          <li className="p-6 border rounded-2xl">Touring & Live Strategy</li>
+        </ul>
+      </section>
+
+      {{/* Submissions */}
+      <section className="py-20 px-6 bg-neutral-200">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl font-semibold">Artist Submissions</h2>
+          <p className="mt-6 text-neutral-700">
+            We selectively review artist submissions that align with our creative direction and long‑term strategy.
+            Please submit links to music, visuals, and a short introduction.
+          </p>
+        </div>
+      </section>
+
+      {/* Clients */}
+      <section className="py-20 px-6 bg-neutral-950 text-white">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl font-semibold">Selected Work & Clients</h2>
+          <p className="mt-6 text-neutral-300">
+            We collaborate with independent artists, established labels, and emerging brands across music and
+            culture.
+          </p>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="py-20 px-6 max-w-5xl mx-auto">
+        <h2 className="text-3xl font-semibold">Contact</h2>
+        <p className="mt-6 text-neutral-700">For inquiries, partnerships, or consultations.</p>
+        <form className="mt-10 grid gap-6 max-w-xl">
+          <input placeholder="Name" className="border p-3 rounded" />
+          <input placeholder="Email" className="border p-3 rounded" />
+          <textarea placeholder="Tell us about your project" className="border p-3 rounded h-32" />
+          <button className="bg-neutral-950 text-white py-3 rounded-2xl">Submit</button>
+        </form>
+      </section>
+    </div>
+  );
+}
